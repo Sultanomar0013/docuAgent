@@ -1,0 +1,37 @@
+{
+  "name": "docuagen-express",
+  "version": "1.0.0",
+  "description": "RAG Chatbot API - Express.js version converted from FastAPI",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "rag",
+    "chatbot",
+    "pdf",
+    "vector-search",
+    "llm"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "chromadb": "^1.8.1",
+    "@xenova/transformers": "^2.17.1",
+    "langchain": "^0.1.36",
+    "@langchain/core": "^0.1.63",
+    "@langchain/community": "^0.0.52",
+    "zod": "^3.22.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
